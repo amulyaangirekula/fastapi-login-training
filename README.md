@@ -15,7 +15,6 @@ This project is a small FastAPI authentication demo that shows how to build a si
 - main.py - FastAPI application with authentication routes
 - index.html - Simple HTML frontend for interacting with the API
 - users.json - JSON file used as a lightweight user store
-- .env.example - Sample environment variables file
 - .gitignore - Files and folders that should not be committed
 
 ## Requirements
@@ -46,13 +45,17 @@ This project is a small FastAPI authentication demo that shows how to build a si
    pip install -r requirements.txt
    ```
 
-3. Create your environment file
+3. Create your local environment file
 
-   ```powershell
-   copy .env.example .env
+   Create a file named .env in the project root and add your own values there.
+
+   Example:
+
+   ```env
+   SECRET_KEY=replace-this-with-your-actual-secret-key
+   ALGORITHM=HS256
+   ACCESS_TOKEN_EXPIRE_MINUTES=30
    ```
-
-   Then update the values in .env with your own settings.
 
 ## Run the application
 
